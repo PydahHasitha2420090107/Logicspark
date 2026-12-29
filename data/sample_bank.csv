@@ -1,0 +1,18 @@
+transaction_id,date,description,amount,reference_id
+TXN001,2026-11-02,Office supplies - Metro Stationers,1737.50,REF001
+TXN002,2026-11-03,Cloud hosting - Nimbus Tech,2225.00,REF002
+TXN003,2026-11-04,Monthly electricity - Tata Power,2712.50,REF003
+TXN004,2026-11-05,Staff travel reimbursement,3200.00,REF004
+TXN005,2026-11-06,Office rent - Skyline Properties,3687.50,REF005
+TXN006,2026-11-07,Courier charges - SwiftShip,4175.00,REF006
+TXN007,2026-11-08,Software subscription - LedgerPro,4662.50,REF007
+TXN008,2026-11-09,Client refund - Acme Retail,5150.00,REF008
+TXN009,2026-11-10,Internet services - Airtel Business,5637.50,REF009
+TXN010,2026-11-11,Equipment purchase - TechHub,6125.00,REF010
+TXN011,2026-11-12,Consulting fee - Northstar Advisors,7112.50,REF011
+TXN012,2026-11-13,Annual insurance premium,7100.00,REF012
+TXN013,2026-11-18,Vendor payment - GreenLeaf Foods,8450.00,REF013
+TXN013,2026-11-18,Vendor payment - GreenLeaf Foods (duplicate),8450.00,REF013
+TXN014,2026-11-19,Marketing campaign - Bright Media,12800.00,REF014
+TXN017,2026-11-22,Fuel card settlement - Indian Oil,6300.00,REF017
+TXN018,2026-11-23,Packaging material - BoxWorks,4725.00,REF018
